@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivio — Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1A1A2E;
+      color: #F0F0F0;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #242442;
+      border: 3px solid #F0F0F0;
+      border-radius: 12px;
+      padding: 2.5rem;
+      box-shadow: 6px 6px 0 #FF3E00;
+    }
+    h1 {
+      color: #FF3E00;
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+    .updated {
+      color: #888;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      color: #4D61FF;
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 2px solid #333;
+      padding-bottom: 0.25rem;
+    }
+    h3 {
+      color: #00E0B0;
+      font-size: 1.05rem;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+    p, li { margin-bottom: 0.5rem; }
+    ul { padding-left: 1.5rem; }
+    strong { color: #FF3E00; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+    }
+    th, td {
+      border: 1px solid #444;
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+    th { background: #1A1A2E; color: #FF3E00; }
+    a { color: #4D61FF; }
+    .contact {
+      margin-top: 2rem;
+      padding: 1rem;
+      background: #1A1A2E;
+      border: 2px solid #FF3E00;
+      border-radius: 8px;
+    }
+    .contact a { color: #FF3E00; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: March 10, 2026</p>
+
+    <h2>1. Introduction</h2>
+    <p>Trivio ("we", "our", "the app") is a multiplayer quiz party game. This Privacy Policy explains how we collect, use, and protect your information when you use Trivio on Android, iOS, or the web.</p>
+
+    <h2>2. Information We Collect</h2>
+
+    <h3>2.1 Account Information</h3>
+    <ul>
+      <li><strong>Email address</strong> — Used for authentication and account recovery</li>
+      <li><strong>Display name</strong> — Chosen by you, visible to other players</li>
+      <li><strong>Avatar</strong> — Profile picture (optional)</li>
+      <li><strong>Authentication provider</strong> — Google, Apple, or email/password</li>
+    </ul>
+
+    <h3>2.2 Gameplay Data</h3>
+    <ul>
+      <li>Quiz answers, scores, streaks, and achievements</li>
+      <li>Game room participation history</li>
+      <li>Leaderboard rankings and level progression</li>
+      <li>Daily Challenge completion records</li>
+    </ul>
+
+    <h3>2.3 Social Data</h3>
+    <ul>
+      <li>Friend connections (mutual, stored as anonymized profile IDs)</li>
+      <li>1v1 challenge history</li>
+      <li>In-game reactions and quick messages (ephemeral, not stored permanently)</li>
+    </ul>
+
+    <h3>2.4 Technical Data</h3>
+    <ul>
+      <li>Device type and operating system version</li>
+      <li>App version</li>
+      <li>Crash reports and performance metrics (anonymized)</li>
+      <li>Push notification tokens (for delivering game notifications)</li>
+    </ul>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>We use your data to:</p>
+    <ul>
+      <li>Provide and operate the game (matchmaking, scoring, leaderboards)</li>
+      <li>Authenticate your account</li>
+      <li>Deliver push notifications (friend challenges, competition starts)</li>
+      <li>Improve app performance and fix bugs</li>
+      <li>Maintain fair play and prevent abuse</li>
+    </ul>
+    <p>We do <strong style="color:#00E0B0">not</strong> use your data for:</p>
+    <ul>
+      <li>Advertising or ad targeting</li>
+      <li>Selling to third parties</li>
+      <li>Profiling beyond gameplay features</li>
+    </ul>
+
+    <h2>4. Data Storage and Security</h2>
+    <p>Your data is stored on <strong>Supabase</strong> (hosted on AWS infrastructure) with:</p>
+    <ul>
+      <li>Encryption at rest and in transit (TLS 1.2+)</li>
+      <li>Row-Level Security (RLS) policies ensuring users can only access their own data</li>
+      <li>Secure authentication via Supabase Auth (supports OAuth 2.0)</li>
+    </ul>
+
+    <h2>5. Third-Party Services</h2>
+    <table>
+      <thead>
+        <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Supabase</td><td>Backend, database, auth, real-time</td><td><a href="https://supabase.com/privacy">Link</a></td></tr>
+        <tr><td>Google Sign-In</td><td>Authentication</td><td><a href="https://policies.google.com/privacy">Link</a></td></tr>
+        <tr><td>Apple Sign-In</td><td>Authentication</td><td><a href="https://www.apple.com/legal/privacy/">Link</a></td></tr>
+        <tr><td>Firebase Cloud Messaging</td><td>Push notifications</td><td><a href="https://firebase.google.com/support/privacy">Link</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2>6. Data Retention</h2>
+    <ul>
+      <li><strong>Account data:</strong> Retained while your account is active</li>
+      <li><strong>Gameplay data:</strong> Retained while your account is active</li>
+      <li><strong>In-game messages:</strong> Ephemeral (broadcast only, not stored after session)</li>
+      <li><strong>Account deletion:</strong> You can request full deletion of your account and all associated data by contacting us. We will process requests within 30 days.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Trivio is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us for removal.</p>
+
+    <h2>8. Your Rights</h2>
+    <p>Depending on your jurisdiction, you may have the right to:</p>
+    <ul>
+      <li>Access your personal data</li>
+      <li>Correct inaccurate data</li>
+      <li>Delete your account and data</li>
+      <li>Export your data</li>
+      <li>Withdraw consent for optional data processing</li>
+    </ul>
+    <p>To exercise these rights, contact us at the email below.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be posted within the app and on our website. Continued use of Trivio after changes constitutes acceptance.</p>
+
+    <div class="contact">
+      <h2 style="margin-top:0; border:none;">10. Contact</h2>
+      <p>For privacy questions or data requests:</p>
+      <p><strong>Email:</strong> <a href="mailto:melphire@gmail.com">melphire@gmail.com</a></p>
+    </div>
+  </div>
+</body>
+</html>

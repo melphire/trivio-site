@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivio — Quiz Party Game</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1A1A2E;
+      color: #F0F0F0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 480px;
+      text-align: center;
+    }
+    .logo {
+      font-size: 4rem;
+      font-weight: 900;
+      color: #FF3E00;
+      letter-spacing: -2px;
+      text-shadow: 4px 4px 0 #4D61FF;
+      margin-bottom: 0.5rem;
+    }
+    .tagline {
+      font-size: 1.2rem;
+      color: #888;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: #242442;
+      border: 3px solid #F0F0F0;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 6px 6px 0 #FF3E00;
+      margin-bottom: 1.5rem;
+    }
+    .features {
+      text-align: left;
+      font-size: 1rem;
+    }
+    .features li {
+      margin-bottom: 0.5rem;
+      list-style: none;
+    }
+    .features li::before {
+      content: "→ ";
+      color: #FF3E00;
+      font-weight: bold;
+    }
+    .links {
+      margin-top: 2rem;
+    }
+    .links a {
+      display: inline-block;
+      color: #4D61FF;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-size: 0.95rem;
+    }
+    .links a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: #FF3E00;
+      color: #fff;
+      font-weight: bold;
+      font-size: 0.8rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 4px;
+      border: 2px solid #F0F0F0;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">TRIVIO</div>
+    <p class="tagline">Quiz Party Game for Friends & Family</p>
+
+    <div class="card">
+      <ul class="features">
+        <li>Real-time multiplayer (2-8 players)</li>
+        <li>10 quiz categories</li>
+        <li>4 difficulty levels</li>
+        <li>Daily challenges & Golden Competitions</li>
+        <li>Global leaderboard & 11 achievements</li>
+        <li>4 languages: EN, IT, FR, ES</li>
+      </ul>
+    </div>
+
+    <span class="badge">Coming Soon on App Store & Google Play</span>
+
+    <div class="links">
+      <a href="privacy">Privacy Policy</a>
+      <a href="support">Support</a>
+    </div>
+  </div>
+</body>
+</html>
